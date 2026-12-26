@@ -1,0 +1,8 @@
+# Generated when the scripts run
+*.pkl
+new_*predictions*.csv
+
+# Environment and editor
+.venv/
+__pycache__/
+.idea/
